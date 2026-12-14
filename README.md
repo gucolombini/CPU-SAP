@@ -30,7 +30,7 @@ Inclui o arquivo do circuito da CPU, assim como todos os componentes utilizados 
 Para construir uma CPU SAP, deve se usar apenas um barramento para a comunicação entre diversos componentes. Para controlar o fluxo desse barramento, se faz uso da Control Unit, que é responsável por gerenciar quais componentes e drivers estão ativos em cada momento, garantindo que não ocorram curtos ou processamento de dados incorretos.
 Recomenda-se então o uso de um Ring Counter para auxiliar nesse processo, com cada um de seus estados sendo decodificado pela UC e permitindo um fluxo específico.
 
-Nessa CPU, o ciclo FETCH é consistente com o de uma SAP comum, mas seus operandos estão armazenados sequencialmente, ou seja, para cada ciclo o próximo operando é sempre o próximo da lista, facilitando a busca. Além disso, todo ciclo da CPU possui as mesas etapas, incluindo na execução, uma vez que a ALU foi desenvolvida de modo que possuindo valor de N e OPCODE, qualquer operação pode ser realizada, simplificando ainda mais o fluxo da CPU.
+Nessa CPU, o ciclo FETCH é consistente com o de uma SAP comum, mas seus operandos estão armazenados sequencialmente, ou seja, para cada ciclo o próximo operando é sempre o próximo da lista, facilitando a busca. Além disso, todo ciclo da CPU possui as mesmas etapas, incluindo na execução, uma vez que a ALU foi desenvolvida de modo que possuindo valor de N e OPCODE, qualquer operação pode ser realizada, simplificando ainda mais o fluxo da CPU.
 
 ### Estados da CPU
 #### FETCH:
